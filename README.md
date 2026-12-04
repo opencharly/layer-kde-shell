@@ -45,7 +45,7 @@ bare-metal consumer adds `sddm` and `systemctl set-default graphical.target`.
 - `charly.yml` — the `kde-shell:` candy entity: the `pod-dbus` require, the
   `distro:` package/AUR sections, the `check:` assertions, and the embedded
   `skill:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
